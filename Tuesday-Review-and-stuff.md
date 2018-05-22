@@ -1,3 +1,8 @@
+Here's all the cool stuff you missed because you didn't come to the instructor led, onsite class last week!
+
+https://github.com/cameronmcnz/git-morning/wiki/Cheat-Sheet
+
+
 ## Did you fork the repository? Clone it?
 
 Remember the project named roshambo-js. Log into your own github account and fork this project if you like. Otherwise you can use the clone you made yesterday. You're probably best just to use the clone.
