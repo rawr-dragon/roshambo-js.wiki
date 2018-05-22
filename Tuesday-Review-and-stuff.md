@@ -11,13 +11,13 @@ This is always okay:
 
 
 This is the traditional git conflict example
-
+`
       ---------------------- feature1
      /                      \
 ----*------------------------*--------- master
         \               /
          * ----------- *  feature2
-
+`
 
 
 Is this what we did? Or did I forget a git add .? Is this not bad?
