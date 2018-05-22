@@ -1,10 +1,14 @@
 This is always okay:
 
 `       -- feature1`
+
       `/  \               `
 `-*---*----*--*----------------------*---* master`
+
                  `\               /`
+
                   `* ----------- * feature2`
+
 
 This is the traditional git conflict example
 
