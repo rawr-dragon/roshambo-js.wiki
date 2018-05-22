@@ -18,9 +18,11 @@ git branch
 
 Q: Can you create branches on the cameronmcnz/roshambo-js repository?
 
-## Clone the repository
+## From yesterday: Need to clone the repository?
 
-Create a folder on your hard drive to host the cloned repository such as:
+Just a review if you didn't do a clone yesterday.
+
+Create a folder on your hard drive to host the cloned repository such as (We used a different folder yesterday):
 
 `C:\_repositories\tuesday`
 
