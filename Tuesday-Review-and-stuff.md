@@ -1,3 +1,42 @@
+This is always okay:
+
+       -- feature1
+      /  \               
+-*---*----*--*----------------------*---* master
+                 \               /
+                  * ----------- * feature2
+
+This is the traditional git conflict example
+
+      ---------------------- feature1
+     /                      \
+----*------------------------*--------- master
+        \               /
+         * ----------- *  feature2
+
+
+
+Is this what we did? Or did I forget a git add .? Is this not bad?
+
+      --------------- feature 1
+     /               \
+----*-----------------*--------- master
+ \               /
+  * ----------- *  feature2
+
+
+What I detailed in the review document and will do in a minute...
+
+
+--------------*-----------------
+  \                        /
+   *----------------------*
+
+
+
+
+
+
 Here's all the cool stuff you missed because you didn't come to the instructor led, onsite class last week!
 
 https://github.com/cameronmcnz/git-morning/wiki/Cheat-Sheet
